@@ -1,0 +1,23 @@
+cmd/collector/sanitize.go
+  s_4ed7dde61313bf::t_de068cccc7e922 616-617
+cmd/collector/sanitize_target_connection_test.go
+  s_4ed7dde61313bf::t_bb8551bfbd41f8 1-47
+conf/collector.conf
+  s_4ed7dde61313bf::t_38a38d0c09b908 116,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "d3355275592e0523771a789a9779916e20b0a04d",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
