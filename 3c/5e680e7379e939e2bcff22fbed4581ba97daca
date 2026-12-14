@@ -1,0 +1,21 @@
+oplog/array_diff.go
+  s_4ed7dde61313bf::t_dd6b9f37410d1a 92-97,100
+integration/v2_array_diff_test.go
+  s_4ed7dde61313bf::t_e0e8c9152101b9 14,25-27,49-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "3c5e680e7379e939e2bcff22fbed4581ba97daca",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
