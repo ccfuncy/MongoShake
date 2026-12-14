@@ -1,0 +1,27 @@
+docs/bugs/README.md
+  s_acee8b0c48741a::t_72cdba4c78b612 85-86
+LOCAL_COORDINATION.md
+  s_acee8b0c48741a::t_72cdba4c78b612 131-134
+TESTING.md
+  s_acee8b0c48741a::t_72cdba4c78b612 689-700
+docs/bugs/auto-change-stream-invalidate-400-20261214.md
+  s_acee8b0c48741a::t_72cdba4c78b612 1-18
+docs/local-coordination/registry.json
+  s_acee8b0c48741a::t_72cdba4c78b612 3934-3993
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "91da6babed452d0f6beef9c98b2f5cc0c69116e3",
+  "prompts": {},
+  "sessions": {
+    "s_acee8b0c48741a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26453-ba6a-7731-96ba-1c7a454a2967",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
