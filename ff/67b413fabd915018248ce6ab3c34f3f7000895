@@ -1,0 +1,21 @@
+docs/bugs/incremental-majority-setting-20261214.md
+  s_acee8b0c48741a::t_c3fe765baa9ba3 1-7
+docs/local-coordination/registry.json
+  s_acee8b0c48741a::t_c3fe765baa9ba3 3945,3948-3954,4018-4049,4058-4068
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "ff67b413fabd915018248ce6ab3c34f3f7000895",
+  "prompts": {},
+  "sessions": {
+    "s_acee8b0c48741a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26453-ba6a-7731-96ba-1c7a454a2967",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
