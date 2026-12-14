@@ -1,0 +1,27 @@
+docs/bugs/prometheus-spool-test-counter-reuse-20261214.md
+  s_acee8b0c48741a::t_138b8739907766 1-11
+docs/bugs/auto-change-stream-invalidate-400-20261214.md
+  s_acee8b0c48741a::t_138b8739907766 18-30
+docs/bugs/change-stream-overlap-truncation-20261214.md
+  s_acee8b0c48741a::t_138b8739907766 1-11
+docs/local-coordination/registry.json
+  s_acee8b0c48741a::t_138b8739907766 3944-3948,3993-4021
+docs/bugs/README.md
+  s_acee8b0c48741a::t_138b8739907766 87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "fb86be9d9b7bd769dd86ec29ef6352ef594544b1",
+  "prompts": {},
+  "sessions": {
+    "s_acee8b0c48741a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26453-ba6a-7731-96ba-1c7a454a2967",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
