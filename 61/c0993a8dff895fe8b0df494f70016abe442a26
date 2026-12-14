@@ -1,0 +1,27 @@
+oplog/array_diff_test.go
+  s_4ed7dde61313bf::t_76f55d750f9e3d 1-46,48-76
+  s_4ed7dde61313bf::t_7a533b6d029231 47
+integration/v2_array_diff_test.go
+  s_4ed7dde61313bf::t_8e1e50df7cf9ad 1-65
+oplog/oplog.go
+  s_4ed7dde61313bf::t_20db38a01cc71d 387-396,419-421,423-425,427,441
+oplog/array_diff.go
+  s_4ed7dde61313bf::t_20db38a01cc71d 1-111,120-122,126-167
+  s_4ed7dde61313bf::t_fd82fd0505b12f 112-119,123-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "61c0993a8dff895fe8b0df494f70016abe442a26",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
