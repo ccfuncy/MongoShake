@@ -1,0 +1,55 @@
+executor/db_writer_bulk.go
+  s_4ed7dde61313bf::t_d3ec78447c42d3 539
+oplog/array_diff_test.go
+  s_4ed7dde61313bf::t_2e22a79c47627b 71-114
+  s_4ed7dde61313bf::t_c3e8554749358f 37-44
+  s_4ed7dde61313bf::t_f82dd10e10ceb3 115-133
+oplog/array_diff.go
+  s_4ed7dde61313bf::t_cd7b16e7e23f42 15-18,25,29,37,60,81,93,96,98,100,114,116,118,122-131,174,217
+  s_4ed7dde61313bf::t_6aee40e4b4454c 24,33-35,46-58,88-92,94-95,101-111,132-134,154-169
+  s_4ed7dde61313bf::t_5043aa409bf5b4 14,78
+integration/v2_array_diff_test.go
+  s_4ed7dde61313bf::t_b3027c280e4d8b 73-78
+  s_4ed7dde61313bf::t_2e22a79c47627b 55,60-61,66-67,72,79-114
+  s_4ed7dde61313bf::t_4e5bd6a75c9c5c 56-59,62-65,68-71
+executor/db_writer_single.go
+  s_4ed7dde61313bf::t_d3ec78447c42d3 335
+oplog/oplog.go
+  s_4ed7dde61313bf::t_5043aa409bf5b4 395-397,407-416,418,421-426,433,451
+  s_4ed7dde61313bf::t_cd7b16e7e23f42 366-367,369,380,390-393,398
+executor/db_writer_command.go
+  s_4ed7dde61313bf::t_d3ec78447c42d3 276
+executor/db_writer.go
+  s_4ed7dde61313bf::t_d3ec78447c42d3 6,443-452
+executor/overlap_window_test.go
+  s_4ed7dde61313bf::t_35079a02a599b0 746-747,759
+  s_4ed7dde61313bf::t_d3ec78447c42d3 700-701,752,765
+  s_4ed7dde61313bf::t_f62cb3ad73c1e3 729-743,753-758,772-797
+  s_4ed7dde61313bf::t_e9402a448ee2c0 698-699
+  s_4ed7dde61313bf::t_4f8aa594b7591b 702-704,726-728
+  s_4ed7dde61313bf::t_c0e0783ff584e4 744-745
+  s_4ed7dde61313bf::t_b278c6578ed0ca 748-751
+  s_4ed7dde61313bf::t_5c134e6df2e230 760-764
+  s_4ed7dde61313bf::t_a16b968f906181 766-771
+  s_4ed7dde61313bf::t_4c43b93f9a154d 798
+executor/bulk_update_overlap_test.go
+  s_4ed7dde61313bf::t_2ab5f1e5309805 122-148
+oplog/lazy.go
+  s_4ed7dde61313bf::t_cd7b16e7e23f42 241-250,258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612110018.113",
+  "base_commit_sha": "250b0f78695c482140e28a33e7ee4049269317ba",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
