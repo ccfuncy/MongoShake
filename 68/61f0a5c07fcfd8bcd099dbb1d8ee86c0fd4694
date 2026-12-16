@@ -1,0 +1,50 @@
+collector/configure/configure.go
+  s_4ed7dde61313bf::t_b1af7f49e01cac 98
+conf/collector.conf
+  s_4ed7dde61313bf::t_b1af7f49e01cac 527-538
+executor/db_writer.go
+  s_4ed7dde61313bf::t_b1af7f49e01cac 443-444,448
+executor/db_writer_command.go
+  s_4ed7dde61313bf::t_b82c7f8c941c43 8,323-333
+collector/configure/template_test.go
+  s_4ed7dde61313bf::t_301d74824713c1 57
+  s_4ed7dde61313bf::t_b82c7f8c941c43 5,9,40,53-56,58-81
+executor/overlap_window_test.go
+  s_4ed7dde61313bf::t_dae0b8b45fee9d 730,732-738,741-743,745-772,877-888
+  s_4ed7dde61313bf::t_301d74824713c1 739-740,744
+  s_4ed7dde61313bf::t_7e002691bbf6b4 876,889-921
+  s_4ed7dde61313bf::t_66e132953184fd 828-875,922,927
+oplog/lazy.go
+  s_4ed7dde61313bf::t_b1af7f49e01cac 244-247
+oplog/array_diff.go
+  s_4ed7dde61313bf::t_21b1d168468524 17-18,116-122,124-129,132-140,142-154,191-192
+  s_4ed7dde61313bf::t_24e975dc543494 35,157,190,193-199
+  s_4ed7dde61313bf::t_4a2e95eeb52bd1 123
+oplog/array_diff_test.go
+  s_4ed7dde61313bf::t_6288315394de57 94,121,139,142-145,165-166
+  s_4ed7dde61313bf::t_5ae1e75cec70a7 127-128
+  s_4ed7dde61313bf::t_7cf2c227ac09a4 135-138,140-141,146-150,163-164
+executor/bulk_update_overlap_test.go
+  s_4ed7dde61313bf::t_e0f634de92e028 4,129-132,161
+  s_4ed7dde61313bf::t_6288315394de57 128,142-155
+  s_4ed7dde61313bf::t_eff6655f6c9354 133-141,156-160
+oplog/oplog.go
+  s_4ed7dde61313bf::t_7cf2c227ac09a4 394,396,403,435
+  s_4ed7dde61313bf::t_b1af7f49e01cac 422-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612152207.149",
+  "base_commit_sha": "6861f0a5c07fcfd8bcd099dbb1d8ee86c0fd4694",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
