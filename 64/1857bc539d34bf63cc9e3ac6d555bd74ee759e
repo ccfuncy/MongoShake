@@ -1,0 +1,41 @@
+executor/db_writer_single.go
+  s_4ed7dde61313bf::t_0122528a879837 325,336,392
+executor/overlap_window_test.go
+  s_4ed7dde61313bf::t_bb3c1b044b0d7d 732-734
+  s_4ed7dde61313bf::t_2a4f794909a40e 772
+executor/db_writer_bulk.go
+  s_4ed7dde61313bf::t_0122528a879837 530,540,625-626
+executor/db_writer_command.go
+  s_4ed7dde61313bf::t_0122528a879837 275,278,329-335
+collector/configure/configure.go
+  s_4ed7dde61313bf::t_d71da972e8f64f 107-109
+collector/configure/template_test.go
+  s_4ed7dde61313bf::t_d71da972e8f64f 35-36,42,56-57,80
+common/community_client.go
+  s_4ed7dde61313bf::t_6646dee708916c 10,17,30-60,80-81,156-157
+executor/db_writer.go
+  s_4ed7dde61313bf::t_0122528a879837 445,447-458,460-473
+conf/collector.conf
+  s_4ed7dde61313bf::t_5e5700bc84052f 528-536,541-549,551
+  s_4ed7dde61313bf::t_dcf121f62b191d 537-538,550
+  s_4ed7dde61313bf::t_9386724a8343af 539-540
+  s_4ed7dde61313bf::t_d71da972e8f64f 552
+cmd/collector/sanitize.go
+  s_4ed7dde61313bf::t_0122528a879837 628,630-634
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612172125.163",
+  "base_commit_sha": "641857bc539d34bf63cc9e3ac6d555bd74ee759e",
+  "prompts": {},
+  "sessions": {
+    "s_4ed7dde61313bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250d0-5043-75d1-a1fc-26125a4bac58",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ccfuncy <ccfuncy@163.com>"
+    }
+  }
+}
